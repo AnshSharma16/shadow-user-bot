@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "tool": "Shadow User Bot v3",
+    "target": "https://www.cuemath.com/",
+    "run_at": "2026-04-09T16:45:50.907084"
+  },
+  "summary": {
+    "drop_off_probability": 100,
+    "drop_off_risk": "HIGH",
+    "friction_score": 100,
+    "biggest_issue": "No system feedback after CTA interaction",
+    "cta_failure": true,
+    "time_to_first_value": "ACHIEVED at Step 1 (23.7s)",
+    "any_value_detected": true,
+    "step_count": 4,
+    "total_time_s": 63.73,
+    "max_form_fields": 0,
+    "lcp_ms": null,
+    "fcp_ms": null,
+    "all_risks": [
+      "DOM Complexity",
+      "Drop-off",
+      "Interaction Hesitation",
+      "Render Blocking",
+      "Performance Friction",
+      "Value Buried Below Fold",
+      "No System Feedback",
+      "No Value Signal"
+    ],
+    "behavioral_diagnosis": [
+      "PRIMARY FAILURE: CTA click does not trigger visible system response. This breaks action-to-outcome expectation and creates user uncertainty, which is a strong predictor of drop-off.",
+      "DELAYED VALUE DELIVERY: Learning content was absent at: Exit Intent / Back Navigation. Users encounter commitment pressure (form, CTA) before experiencing product value.",
+      "INTERACTION FRICTION: Average hesitation across 3 step(s) was 18.7s \u2014 indicating UI unreadiness or unclear next-action signals.",
+      "EXIT PATTERN: User navigated away before completing the flow. Unresolved objection \u2014 likely trust, price, or value uncertainty."
+    ],
+    "top_recommendations": [
+      "Primary CTA took too long to become interactive. Ensure hero section renders with server-side HTML, not JS-injected content.",
+      "Inline critical CSS, defer non-essential JS, preconnect to font/image CDN origins.",
+      "Page took 5.22s. Run Lighthouse; prioritise render-blocking resources.",
+      "1778 DOM nodes: audit and remove non-essential third-party widgets.",
+      "Ensure CTA produces immediate visible feedback: open a modal, navigate to a booking page, or reveal an inline form on click."
+    ]
+  },
+  "steps": [
+    {
+      "step": 1,
+      "name": "Landing Page",
+      "url": "https://www.cuemath.com/en-in/",
+      "load_time_s": 5.22,
+      "time_spent_s": 18.05,
+      "input_fields": 0,
+      "cta_count": 2,
+      "value_detected": true,
+      "value_signal": {
+        "value_detected": true,
+        "matched_keywords": [
+          "lesson",
+          "class",
+          "problem",
+          "concept",
+          "curriculum"
+        ],
+        "keyword_count": 8
+      },
+      "modal_opened": null,
+      "url_changed": null,
+      "perf": {
+        "fcp": 3308,
+        "lcp": null,
+        "dom_nodes": 1778,
+        "dom_interactive_ms": 3419,
+        "transfer_size_kb": 35
+      },
+      "scroll_info": {
+        "page_height": 2442,
+        "viewport_height": 800,
+        "above_fold_pct": 33
+      },
+      "screenshot": "screenshots_20260409_164438\\step1_landing.png",
+      "risks": [
+        "Interaction Hesitation",
+        "Render Blocking",
+        "Performance Friction",
+        "DOM Complexity"
+      ],
+      "observations": [
+        "Interaction hesitation detected \u2014 18.1s wait before key element became interactive (threshold: 3.0s)",
+        "Learning value signal detected \u2014 keywords: lesson, class, problem",
+        "Performance friction (LCP/FCP delay) \u2014 FCP 3308ms: users see a blank screen longer than acceptable",
+        "Performance friction (LCP/FCP delay) \u2014 wall-clock load 5.22s exceeds 3.5s threshold",
+        "High cognitive load due to form complexity \u2014 DOM has 1778 nodes (target <1500): third-party script accumulation",
+        "Page weight 35KB",
+        "2 relevant CTA(s) visible \u2014 value proposition accessible"
+      ],
+      "recommendations": [
+        "Primary CTA took too long to become interactive. Ensure hero section renders with server-side HTML, not JS-injected content.",
+        "Inline critical CSS, defer non-essential JS, preconnect to font/image CDN origins.",
+        "Page took 5.22s. Run Lighthouse; prioritise render-blocking resources.",
+        "1778 DOM nodes: audit and remove non-essential third-party widgets."
+      ],
+      "score_penalty": 53
+    },
+    {
+      "step": 2,
+      "name": "CTA Click / Trial Booking",
+      "url": "https://www.cuemath.com/en-in/",
+      "load_time_s": 2.16,
+      "time_spent_s": 30.13,
+      "input_fields": 0,
+      "cta_count": 3,
+      "value_detected": true,
+      "value_signal": {
+        "value_detected": true,
+        "matched_keywords": [
+          "lesson",
+          "class",
+          "problem",
+          "video",
+          "concept"
+        ],
+        "keyword_count": 9
+      },
+      "modal_opened": false,
+      "url_changed": false,
+      "perf": null,
+      "scroll_info": null,
+      "screenshot": "screenshots_20260409_164438\\step2_cta_click.png",
+      "risks": [
+        "No System Feedback",
+        "Interaction Hesitation"
+      ],
+      "observations": [
+        "CTA click did not trigger any visible system response \u2014 no modal, no navigation, no form appeared",
+        "Interaction hesitation detected \u2014 30.1s wait before key element became interactive (threshold: 3.0s)",
+        "Learning value signal detected \u2014 keywords: lesson, class, problem",
+        "Page load 2.16s \u2014 acceptable"
+      ],
+      "recommendations": [
+        "Ensure CTA produces immediate visible feedback: open a modal, navigate to a booking page, or reveal an inline form on click.",
+        "Post-CTA form took too long to appear. If using a modal, preload its content in the background so it opens instantly on click."
+      ],
+      "score_penalty": 60
+    },
+    {
+      "step": 3,
+      "name": "Form Exploration",
+      "url": "https://www.cuemath.com/en-in/",
+      "load_time_s": 0,
+      "time_spent_s": 0.14,
+      "input_fields": 0,
+      "cta_count": 2,
+      "value_detected": true,
+      "value_signal": {
+        "value_detected": true,
+        "matched_keywords": [
+          "lesson",
+          "class",
+          "problem",
+          "video",
+          "concept"
+        ],
+        "keyword_count": 9
+      },
+      "modal_opened": null,
+      "url_changed": null,
+      "perf": null,
+      "scroll_info": {
+        "page_height": 8253,
+        "viewport_height": 800,
+        "above_fold_pct": 10
+      },
+      "screenshot": "screenshots_20260409_164438\\step3_form_explore.png",
+      "risks": [
+        "Value Buried Below Fold"
+      ],
+      "observations": [
+        "Learning value signal detected \u2014 keywords: lesson, class, problem",
+        "Only 10% of page is above the fold \u2014 primary value proposition buried below scroll"
+      ],
+      "recommendations": [
+        "Move headline, sub-copy, and CTA above the fold. Users who don't see the offer in the first screen leave without scrolling."
+      ],
+      "score_penalty": 10
+    },
+    {
+      "step": 4,
+      "name": "Exit Intent / Back Navigation",
+      "url": "about:blank",
+      "load_time_s": 0,
+      "time_spent_s": 8.03,
+      "input_fields": 0,
+      "cta_count": 0,
+      "value_detected": false,
+      "value_signal": {
+        "value_detected": false,
+        "matched_keywords": [],
+        "keyword_count": 0
+      },
+      "modal_opened": null,
+      "url_changed": null,
+      "perf": null,
+      "scroll_info": null,
+      "screenshot": "screenshots_20260409_164438\\step4_exit_intent.png",
+      "risks": [
+        "Interaction Hesitation",
+        "No Value Signal",
+        "Drop-off"
+      ],
+      "observations": [
+        "Interaction hesitation detected \u2014 8.0s wait before key element became interactive (threshold: 3.0s)",
+        "Delayed value delivery \u2014 no learning content detected on this step (matched 0 of required 2+ educational keywords)",
+        "Exit intent behaviour detected \u2014 user navigated away mid-flow, indicating unresolved objection or friction point"
+      ],
+      "recommendations": [
+        "Deploy exit-intent overlay with trust signal (e.g. '50,000+ students') and a softer CTA on the booking step."
+      ],
+      "score_penalty": 80
+    }
+  ]
+}

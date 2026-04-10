@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "tool": "Shadow User Bot",
+    "target": "https://www.cuemath.com/",
+    "run_at": "2026-04-08T16:23:38.586992"
+  },
+  "summary": {
+    "step_count": 4,
+    "total_time_s": 20.26,
+    "max_form_fields": 0,
+    "friction_score": 63,
+    "drop_off_probability_pct": 73,
+    "biggest_issue": "Confusion",
+    "all_risks": [
+      "Drop-off",
+      "Performance Friction",
+      "Confusion"
+    ]
+  },
+  "steps": [
+    {
+      "step": 1,
+      "name": "Landing Page",
+      "url": "https://www.cuemath.com/en-in/",
+      "load_time_s": 5.93,
+      "time_spent_s": 2.59,
+      "input_fields": 0,
+      "cta_count": 4,
+      "risks": [
+        "Performance Friction"
+      ],
+      "observations": [
+        "Page loaded in 5.93s \u2014 exceeds 3.5s UX threshold",
+        "4 CTA(s) visible \u2014 value proposition present"
+      ],
+      "score_penalty": 15
+    },
+    {
+      "step": 2,
+      "name": "CTA Click / Trial Booking Page",
+      "url": "https://www.cuemath.com/en-in/",
+      "load_time_s": 1.41,
+      "time_spent_s": 3.58,
+      "input_fields": 0,
+      "cta_count": 6,
+      "risks": [
+        "Confusion"
+      ],
+      "observations": [
+        "User hesitated 3.6s \u2014 possible confusion or evaluation anxiety",
+        "Page loaded in 1.41s \u2014 acceptable load time",
+        "6 CTA(s) visible \u2014 value proposition present"
+      ],
+      "score_penalty": 4
+    },
+    {
+      "step": 3,
+      "name": "Form Exploration",
+      "url": "https://www.cuemath.com/en-in/",
+      "load_time_s": 0,
+      "time_spent_s": 4.83,
+      "input_fields": 0,
+      "cta_count": 4,
+      "risks": [
+        "Confusion"
+      ],
+      "observations": [
+        "User hesitated 4.8s \u2014 possible confusion or evaluation anxiety",
+        "4 CTA(s) visible \u2014 value proposition present"
+      ],
+      "score_penalty": 14
+    },
+    {
+      "step": 4,
+      "name": "Exit Intent / Back Navigation",
+      "url": "about:blank",
+      "load_time_s": 0,
+      "time_spent_s": 1.92,
+      "input_fields": 0,
+      "cta_count": 0,
+      "risks": [
+        "Drop-off"
+      ],
+      "observations": [
+        "Exit intent detected \u2014 user reconsidered mid-flow"
+      ],
+      "score_penalty": 30
+    }
+  ]
+}
